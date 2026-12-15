@@ -1,0 +1,10 @@
+streamlit==1.68.0
+tensorflow==2.21.0
+transformers==5.27.1
+torch==2.14.1
+numpy==2.4.6
+pandas==2.2.3
+scikit-learn==1.6.1
+nltk==3.10.4
+emoji==2.16.0
+contractions==0.1.73
