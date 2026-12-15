@@ -1,4 +1,6 @@
 # COVID-19 Tweet Sentiment Analysis
+<img width="621" height="870" alt="image" src="https://github.com/user-attachments/assets/637dd87e-0444-49b5-8803-44fed113ef61" />
+
 
 Three-class sentiment classification (**Negative / Neutral / Positive**) of COVID-19 tweets using a Simple RNN, a Bidirectional LSTM and a fine-tuned DistilBERT, deployed with Streamlit.
 
